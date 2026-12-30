@@ -1743,16 +1743,16 @@
         },
         {
             "name": "turnmark/scraper",
-            "version": "0.10.1",
+            "version": "0.10.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/turnmark/scraper.git",
-                "reference": "81f93f005277d3f424a0c7f64c2e6040e073a9d4"
+                "reference": "6f3b95a99b9f540d682d295432a65deedc3702bf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/turnmark/scraper/zipball/81f93f005277d3f424a0c7f64c2e6040e073a9d4",
-                "reference": "81f93f005277d3f424a0c7f64c2e6040e073a9d4",
+                "url": "https://api.github.com/repos/turnmark/scraper/zipball/6f3b95a99b9f540d682d295432a65deedc3702bf",
+                "reference": "6f3b95a99b9f540d682d295432a65deedc3702bf",
                 "shasum": ""
             },
             "require": {
@@ -1799,7 +1799,8 @@
                 "issues": "https://github.com/turnmark/turnmark/issues",
                 "source": "https://github.com/turnmark/turnmark"
             },
-            "time": "2026-10-02T05:36:33+00:00"
+            "time": "2026-12-30T05:31:36+00:00",
+            "published-time": "2026-12-30T05:37:47+00:00"
         }
     ],
     "packages-dev": [
@@ -6827,5 +6828,5 @@
         "php": "^8.5"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
